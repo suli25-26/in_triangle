@@ -16,5 +16,6 @@ public class Solution {
 
         double area = Triangle.calcArea(base, height);
         System.out.printf("%.2f\n", area);
+        sc.close();
     }
 }
